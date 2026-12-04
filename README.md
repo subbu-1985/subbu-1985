@@ -86,20 +86,12 @@ Vasireddy Venkatadri Institute of Technology
 
 ---
 
-## 🏆 Achievements
-
-- 🥈 Runner-up in College Hackathon.
-- 🏅 Best Class Representative Award – 4-1 Semester.
-- 📜 Google Associate Cloud Engineer Certification.
-- 📜 NPTEL Programming in Java and Cloud Computing.
-
----
 
 ## 📫 Connect With Me
 
 - GitHub: [@subbu-1985](https://github.com/subbu-1985)
 - Email: purnisubbu28@gmail.com
-- LinkedIn: Add your LinkedIn profile URL
+- LinkedIn: https://www.linkedin.com/in/purni-subramanyam-2a5379385/
 
 ---
 
